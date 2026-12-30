@@ -41,3 +41,26 @@ I would also check whether users who engage with these features have higher enqu
 Q.8  What is Google Analytics?
 Common with Mixpanel/Amplitude: It uses an event-based data model to track activities such as page views, clicks, searches, form submissions and purchases.
 CarDekho could use GA4 to understand how users arrive at its website, which marketing channels generate traffic and how visitors interact with vehicle listings."
+
+Q.9 How would you use GA4 to understand website traffic performance?
+I would look at metrics such as:
+- Total users and new users.
+- Sessions and engaged sessions.
+- Traffic source and medium.
+- Landing page performance.
+- Key events and key event rate.
+Then I would compare the performance of organic search, paid campaigns, direct traffic and referral traffic.
+
+Q.10 What is the difference between Google Analytics and Mixpanel? 
+Google Analytics is particularly useful for understanding website traffic, acquisition channels, marketing performance and user engagement.
+Mixpanel focuses more on detailed product behaviour, such as feature adoption, user journeys, retention and conversion funnels.
+
+Q.11 CarDekho is getting good website traffic, but enquiries are decreasing. How would you investigate using these tools?
+First, I would validate whether the decline is genuine and check whether event tracking or reporting definitions have changed.
+Second, I would use GA4 to investigate traffic sources, landing pages, devices and user acquisition trends.
+Third, I would use Mixpanel or Amplitude to analyse the product funnel, from car search to enquiry submission.
+Fourth, I would segment users by city, device, traffic source and new versus returning users to identify the affected segments.
+Finally, I would identify the biggest drop-off point, work with the Product and Engineering teams to investigate the root cause and recommend improvements.
+I would then monitor conversion rates after implementing the changes. 
+
+Q.12 
