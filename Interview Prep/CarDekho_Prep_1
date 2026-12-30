@@ -1,1 +1,43 @@
-Hi there
+Q.1 What is Mixpanel? 
+Mixpanel: "Mixpanel is a product analytics platform that helps businesses understand how users interact with their websites and mobile applications.
+It tracks user activities through events such as sign-ups, searches, clicks, product views and purchases.
+Product teams can use this information to analyse user engagement, conversion funnels, retention and feature adoption.
+For example, at CarDekho, we could use Mixpanel to understand how many users search for a car, view vehicle listings and eventually submit an enquiry."
+
+Q.2 What is funnel analysis in Mixpanel?
+Funnel analysis helps us understand how users move through a predefined sequence of steps and identify where they abandon the process.
+Users are dropping off significantly between listing views and enquiry form submissions, we could be the reasons? 
+Possible causes could be pricing concerns, insufficient vehicle information, complicated enquiry forms or technical issues. 
+
+Q.3 What is retention analysis in Mixpanel? 
+"Retention analysis measures how many users return to a product after their initial interaction.
+
+Q.4 What are Insights, Funnels, Flows and Retention in Mixpanel?
+- Insights: Analyse event trends, user activity and engagement over time.
+- Funnels: Identify conversion rates and drop-offs across predefined steps.
+- Flows: Understand the paths users take before or after an event.
+- Retention: Analyse whether users return after their first interaction.
+
+Q.5 What is Event Segmentation? 
+Event segmentation allows us to analyse specific user actions and break down their behaviour based on different dimensions 
+For example, I could analyse the number of car searches performed over the last 30 days and segment the data by city, device type, car brand or customer type.
+This helps identify which customer segments are contributing most to product engagement. 
+
+
+Q.6 What is Cohort analysis? 
+A cohort is a group of users who share a common characteristic or behaviour. For e.g 
+- Users who registered in December.
+- Users who searched for SUVs.
+- Users who viewed more than five vehicle listings.
+- Users who submitted an enquiry. 
+Cohort analysis helps identify which types of customers are more engaged and more likely to convert
+
+
+Q.7 How would you identify which features are driving user engagement?
+if CarDekho has features such as car comparison, price comparison and expert reviews, I would compare their adoption and engagement. 
+I would also check whether users who engage with these features have higher enquiry conversion or retention rates.
+
+
+Q.8  What is Google Analytics?
+Common with Mixpanel/Amplitude: It uses an event-based data model to track activities such as page views, clicks, searches, form submissions and purchases.
+CarDekho could use GA4 to understand how users arrive at its website, which marketing channels generate traffic and how visitors interact with vehicle listings."
