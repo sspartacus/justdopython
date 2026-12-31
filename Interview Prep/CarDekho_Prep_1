@@ -98,3 +98,50 @@ Step 4 — Segmentation
 Compare conversion by city, device, car brand and traffic source.
 Step 5 — Recommendation
 Recommend product changes, validate them through an experiment and measure the impact on qualified enquiries.
+
+
+-- A/B TESTING
+Q.17 How would you design an A/B test for a redesigned vehicle enquiry form?
+- Hypothesis: A shorter enquiry form will increase lead submissions.
+- Control group: Existing enquiry form.
+- Treatment group: Redesigned shorter form.
+- Randomisation: Assign eligible users consistently to the two groups.
+- Primary metric: Enquiry submission rate.
+- Guardrail metrics: Lead quality, invalid leads, form errors and page performance.
+- Analysis: Compare the results and assess statistical significance.
+
+-- SQL 
+Q.18 Calculate listing-to-lead conversion
+WITH user_events AS (
+    SELECT
+        user_id,
+        MAX(CASE
+            WHEN event_name = 'listing_view' THEN 1
+            ELSE 0
+        END) AS viewed_listing,
+        MAX(CASE
+            WHEN event_name = 'lead_submit' THEN 1
+            ELSE 0
+        END) AS submitted_lead
+    FROM events
+    GROUP BY user_id
+)
+
+SELECT
+    COUNT(DISTINCT CASE
+        WHEN viewed_listing = 1 THEN user_id
+    END) AS listing_view_users,
+
+    COUNT(DISTINCT CASE
+        WHEN viewed_listing = 1
+         AND submitted_lead = 1 THEN user_id
+    END) AS lead_users,
+
+    100.0 * COUNT(DISTINCT CASE
+        WHEN viewed_listing = 1
+         AND submitted_lead = 1 THEN user_id
+    END)
+    / NULLIF(COUNT(DISTINCT CASE
+        WHEN viewed_listing = 1 THEN user_id
+    END), 0) AS conversion_rate
+FROM user_events;
