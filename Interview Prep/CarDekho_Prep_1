@@ -63,4 +63,38 @@ Fourth, I would segment users by city, device, traffic source and new versus ret
 Finally, I would identify the biggest drop-off point, work with the Product and Engineering teams to investigate the root cause and recommend improvements.
 I would then monitor conversion rates after implementing the changes. 
 
-Q.12 
+Q.12 How would you measure the success of a newly launched CarDekho feature? 
+I would begin by understanding the objective of the feature and defining success metrics.
+For example, if CarDekho introduces a new car comparison feature, I would track:
+- Feature adoption: How many users use it?
+- Engagement: How frequently is it used?
+- Completion: How many users compare two or more cars?
+- Conversion: How many users submit enquiries after using it?
+- Retention: Do users who use the feature return more frequently?
+Finally, I would use an A/B experiment where appropriate to measure whether the feature itself causes an improvement in the desired outcome
+
+Q.13 How would you validate whether data collected in these tools is accurate?
+I would check for duplicate events, missing values and inconsistent event naming. 
+I would compare event counts against the underlying database or backend records using SQL to identify discrepancies.
+
+Q.14 Have you used Mixpanel or Amplitude?"
+I haven't worked directly on Mixpanel or Amplitude. 
+However, I understand the core concepts of product analytics, including event tracking, funnel analysis, cohort analysis, retention and user engagement.
+Since I already have experience working with SQL, dashboards and analytical datasets, I believe I can adapt to these platforms quickly
+
+Q.15 Have you ever created a funnel in Mixpanel?
+I haven't created one directly in Mixpanel, but I understand the analytical process. I would define the sequence of events, configure the funnel, 
+select the appropriate conversion window, analyse drop-offs and segment the results based on relevant user properties. 
+The same analytical logic can also be implemented using SQL
+
+Q.16 Business problem: CarDekho wants to increase the number of vehicle enquiries.
+Step 1 — Acquisition
+Use GA4 to identify which channels generate relevant website visitors.
+Step 2 — User behaviour
+Use Mixpanel or Amplitude to identify the most frequently used features and customer journeys.
+Step 3 — Conversion
+Build a funnel to identify the largest drop-off between listing views and enquiries.
+Step 4 — Segmentation
+Compare conversion by city, device, car brand and traffic source.
+Step 5 — Recommendation
+Recommend product changes, validate them through an experiment and measure the impact on qualified enquiries.
