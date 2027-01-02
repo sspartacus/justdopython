@@ -1,3 +1,75 @@
 Week1 2nd Sat 2027
 Practical Project 
 Retail Sales & Inventory Calculator 
+Code: 
+products = {
+    "T-shirt": {
+        "price": 799,
+        "opening_stock": 100,
+        "units_sold": 65
+    },
+
+    "Jeans": {
+        "price": 1499,
+        "opening_stock": 80,
+        "units_sold": 55
+    },
+
+    "Shoes": {
+        "price": 2499,
+        "opening_stock": 50,
+        "units_sold": 45
+    },
+
+    "Jacket": {
+        "price": 1999,
+        "opening_stock": 40,
+        "units_sold": 15
+    },
+
+    "Cap": {
+        "price": 399,
+        "opening_stock": 120,
+        "units_sold": 100
+    }
+}
+
+def calculate_revenue(price, units_sold):
+    return price * units_sold
+
+def calculate_remaining_stock(opening_stock, units_sold):
+    return opening_stock - units_sold
+
+def check_stock_status(remaining_stock):
+
+    if remaining_stock < 10:
+        return "Low Stock"
+
+    elif remaining_stock <= 30:
+        return "Moderate Stock"
+
+    else:
+        return "Healthy Stock"
+
+  total_revenue = 0
+total_inventory_value = 0
+
+for product_name, details in products.items():
+  price = details["price"]
+  opening_stock = details["opening_stock"]
+  units_sold = details["units_sold"] 
+
+  revenue = calculate_revenue(price, units_sold)
+
+  remaining_stock = calculate_remaining_stock(opening_stock, units_sold)
+
+  stock_status = check_stock_status(remaining_stock) 
+
+  inventory_value = remaining_stock * price 
+  total_revenue += revenue  
+  total_inventory_value += inventory_value
+
+  print("\nProduct:", product_name)
+  print("Revenue:", revenue)
+  print("Remaining Stock:", remaining_stock)
+  print("Stock Status:", stock_status)
